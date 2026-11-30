@@ -5165,27 +5165,6 @@
     "last_updated": "2026-11-26"
   },
   {
-    "name": "Venly",
-    "program_url": "https://www.intigriti.com/programs/arkane/arkanenetwork/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€5000",
-    "inscope_domains": [
-      "api-wallet.venly.io",
-      "api.arkane.network",
-      "connect.arkane.network ",
-      "connect.venly.io",
-      "login.arkane.network",
-      "login.venly.io",
-      "wallet.venly.io",
-      "api-wallet-sandbox.venly.io"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
     "name": "Visma Responsible Disclosure",
     "program_url": "https://www.intigriti.com/programs/visma/VismaResponsibleDisclosure/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -9284,17 +9263,17 @@
     "platform": "Bugcrowd",
     "reward": "$7500",
     "inscope_domains": [
-      "█████████████████████████████████████████",
-      "█████████████████",
-      "███████████████████████████████████████████████████████"
+      "https://manager.trial.lsk.lightspeed.app/",
+      "https://mylightspeed.app",
+      "https://hq.breadcrumb.com/hq/restaurants/bounty-cafe-2/"
     ],
     "outofscope_domains": [
-      "███████████████████████",
-      "██████████████████████████████████"
+      "https://lightspeedhq.com/trial ",
+      "https://pos-admin.trial.lsk.lightspeed.app"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "Lightspeed Retail",
@@ -9303,27 +9282,27 @@
     "platform": "Bugcrowd",
     "reward": "$7500",
     "inscope_domains": [
-      "█████████████████████████████████",
-      "█████████████████████████████",
-      "███████████████████████████",
-      "█████████████████████████████████████████████████████████",
-      "█████████████████████████████████████████████████████████████████████",
-      "██████████████████████████████"
+      "https://developers.retail.lightspeed.app",
+      "https://payment-connectors.vendhq.com/",
+      "https://store.retail.lightspeed.app",
+      "https://apps.apple.com/us/app/ecwid-ecommerce/id626731456",
+      "https://play.google.com/store/apps/details?id=com.ecwid.android&pli=1",
+      "https://app.ecwid.com/api/v3/"
     ],
     "outofscope_domains": [
-      "█████████████████████████████████",
-      "████████████████",
-      "████████████████████████████████████████",
-      "███████████████████",
-      "████████████████████",
-      "████████████████████████████",
-      "████████████████████████",
-      "██████████████████████████████████",
-      "██████████████████████"
+      "x-series-support.lightspeedhq.com",
+      "vendhq.force.com",
+      "vendimageuploadcdn.global.ssl.fastly.net",
+      "partners.vendhq.com",
+      "track.api.vendhq.com",
+      "your-store.vendecommerce.com",
+      "partnerportal.vendhq.com",
+      "https://support.ecwid.com/hc/en-us",
+      "https://www.ecwid.com/"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-11-30"
   },
   {
     "name": "Lime",
@@ -65017,6 +64996,27 @@
       "www.h1.community",
       "www.hackeronestatus.com"
     ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Venly",
+    "program_url": "https://www.intigriti.com/programs/arkane/arkanenetwork/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€5000",
+    "inscope_domains": [
+      "api-wallet.venly.io",
+      "api.arkane.network",
+      "connect.arkane.network ",
+      "connect.venly.io",
+      "login.arkane.network",
+      "login.venly.io",
+      "wallet.venly.io",
+      "api-wallet-sandbox.venly.io"
+    ],
+    "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
