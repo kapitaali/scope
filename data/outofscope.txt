@@ -635,6 +635,7 @@ e.g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
@@ -699,7 +700,6 @@ e.g.*.slackhq.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
 *.zimpler.com
-*.uphodl.com
 shop.*.be
 *.zabka-snrs.zabka.pl
 *.intigriti.io
@@ -3674,11 +3674,6 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
-rancher.ninjakiwi.com
-rancher.ninjakiwi.me
-store.ninjakiwi.com
-support.ninjakiwi.com
-icarusadmin.ninjakiwi.com
 a.simplemdm.com
 personio.de
 personio.slack.com
@@ -3734,19 +3729,6 @@ vacatures.uzleuven.be
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
-api.uphold.com
-wallet.uphold.com
-api.topperpay.com
-app.topperpay.com
-graphql.topperpay.com
-api.enterprise.uphold.com
-cms.optimuscards.com
-status.uphold.com
-uphodl.com
-support.topperpay.com
-support-staging.topperpay.com
-support.uphold.com
-support-sandbox.uphold.com
 cds.vrt.radio
 innovatie.vrt.be
 vtmgo.be
