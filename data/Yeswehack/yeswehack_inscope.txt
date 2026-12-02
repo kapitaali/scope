@@ -119,6 +119,12 @@ decathlon.be
 decathlon.pl
 decathlon.cz
 decathlon.ca
+decathlon.at
+decathlon.cl
+decathlon.co
+decathlon.ie
+decathlon.sk
+decathlon.mx
 decathlon.hu
 decathlon.ro
 decathlon.com.tr

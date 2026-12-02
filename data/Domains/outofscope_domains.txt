@@ -1173,6 +1173,8 @@ status.arkoselabs.com
 careers.abb
 hub.electrification.us.abb.com
 stringsizer.abb.com
+applications.abercrombie.com
+nonmerchvendorprofile.anfcorp.com
 docs.moderntreasury.com
 help.moderntreasury.com
 app.moderntreasury.com
@@ -1301,6 +1303,8 @@ c21.hk
 century21.hk
 glide.com
 compass.com
+bitmitigate.epik.com
+tp-nl.epik.com
 staebapp01.allegion.com
 stczpisupplier.allegion.com
 stisupplier.allegion.com
@@ -2779,6 +2783,7 @@ status.gitlab.com
 support.gitlab.com
 translate.gitlab.com
 us-federal-gitlab.com
+authenticator.cursor.sh
 developers.cloudflare.com
 api.staging.realtime.cloudflare.com
 app.dyte.io
@@ -2981,14 +2986,6 @@ trouw.nl
 abonnement.trouw.nl
 actie.trouw.nl
 elect.tweakers.net
-boekentoy.uzleuven.be
-uz-laboboeken.web.app
-laboboeken.uzleuven.be
-boekentoy.firebaseio.com
-uz-laboboeken.firebaseio.com
-jobs.uzleuven.be
-uzleuven.atlassian.net
-vacatures.uzleuven.be
 forums.ubisoft.com
 ivalua.ubisoft.com
 suppliers-ivalua.ubisoft.com
