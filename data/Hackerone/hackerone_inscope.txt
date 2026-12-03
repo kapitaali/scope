@@ -1,4 +1,8 @@
 github.com
+pid-provider.bundesdruckerei.de
+pidp-tsl.pid-provider.bundesdruckerei.de
+pidp-tsl.preprod.pid-provider.bundesdruckerei.de
+preprod.pid-provider.bundesdruckerei.de
 wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com
 *.wolt.com
 wolt.com
@@ -3413,7 +3417,10 @@ registry.gitlab.com
 accounts.x.ai
 ai.x.grokapp
 ai.x.grok
+ai.x.grok.bot
 chat.x.com
+co.anysphere.cursor
+co.anysphere.sand
 console.x.ai
 console.x.com
 cursor.com
@@ -3422,6 +3429,7 @@ grok.com
 grokipedia.com
 money.x.com
 pscp.tv
+spacexsi.com
 t.co
 x.ai
 x.com
