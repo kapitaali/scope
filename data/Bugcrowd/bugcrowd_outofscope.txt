@@ -433,6 +433,8 @@ i.octopus.com
 ir.octopus.com
 shop.octopus.com
 portal.octopus.com
+learning.octopus.com
+*.dev.octopus.com
 personal.trexcloud.com
 1.oktapreview.com
 2.oktapreview.com
