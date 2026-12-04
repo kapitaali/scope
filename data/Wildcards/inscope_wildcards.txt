@@ -322,6 +322,10 @@ app*.hubspot.com
 *.verilyme.com
 *.varonis.com
 *.varonis.io
+*.klarna.com
+*.klarna.net
+*.klarnacdn.net
+*.pricerunner.com
 *.nflxext.com
 *.nflximg.net
 *.nflxso.net
@@ -882,8 +886,6 @@ paypal-*.com
 *.tstaging.com
 *.tstaging.tools
 *.fetlife.com
-*.algolia.net
-*.algolianet.com
 *.grab-sure.com
 *.grab.co
 *.grab.com
@@ -1049,6 +1051,16 @@ sks-*.exo.io
 *.werkenbijgamma.be
 *.werkenbijkarwei.nl
 *.latchapp.com
+*.klubcinema.fr
+*.megatix.be
+*.kinepolis.be
+*.kinepolis.ch
+*.kinepolis.com
+*.kinepolis.fr
+*.kinepolis.lu
+*.kinepolis.nl
+*.landmarkcinemas.com
+*.mjrtheatres.com
 *.kruidvatkids.nl
 *.kruidvat.nl
 *.kruidvat.be
