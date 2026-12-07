@@ -23,8 +23,6 @@ bugcrowd*.freshdesk.com
 *.db.fivetran.com
 *.hostgator.com.br
 *.hostgator.mx
-*.arubanetworks.com
-*.hpe.com
 *dev.ibotta.com
 *.ecomanda.com.br
 *.ecomanda.app
@@ -596,8 +594,6 @@ staging*.runnr.in
 *.bitlove.co
 *.qms.grab.com
 *.kayakairplanemode.com
-*.basecamphq.com
-*.highrisehq.com
 *.email.shopify.com
 *.business.booking.com
 *.formassembly.com
@@ -682,6 +678,10 @@ e.g.*.slackhq.com
 *.lxc.liferay.com
 *.nexuzhealth.pro
 *.vectus.in
+*.pdq.com
+*.pdq.tools
+*.simplemdm.com
+*.smartdeploy.com
 *.cpa.iqoption.com
 *.brightplus.be
 *.career.be
