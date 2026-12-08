@@ -1,1 +1,5 @@
-*.hey.com
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
+*.truelayer.cloud
+*.truelayer.io

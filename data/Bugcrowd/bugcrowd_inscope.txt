@@ -154,9 +154,6 @@ chipotle.com
 chipotle.co.uk
 catering.chipotle.com
 services.chipotle.com
-*.meraki.com
-*.ikarem.io
-*.network-auth.com
 wien.gv.at
 *.wien.gv.at
 *.magwien.gv.at
@@ -308,7 +305,6 @@ accounts.hytale.com
 store.hytale.com
 hytale.com
 hytale.dev
-arcanitegames.ca
 chrome.google.com
 market.android.com
 content-server.ibotta.com
