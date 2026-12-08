@@ -898,6 +898,7 @@ paypal-*.com
 *.ovofinansial.com
 *.taralite.com
 *.kayak.com
+*.hey.com
 *.pci.shopifyinc.com
 *.shopify.com
 *.myshopify.com

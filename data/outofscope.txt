@@ -594,6 +594,8 @@ staging*.runnr.in
 *.bitlove.co
 *.qms.grab.com
 *.kayakairplanemode.com
+*.basecamphq.com
+*.highrisehq.com
 *.email.shopify.com
 *.business.booking.com
 *.formassembly.com
@@ -3347,6 +3349,7 @@ affiliates.kayak.com
 cruises.kayak.com
 kayak.com
 klassereise.checkfelix.com
+basecamp.com
 cdn.shopify.com
 community.shopify.com
 community.shopify.dev

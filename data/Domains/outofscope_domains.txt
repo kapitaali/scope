@@ -2603,6 +2603,7 @@ affiliates.kayak.com
 cruises.kayak.com
 kayak.com
 klassereise.checkfelix.com
+basecamp.com
 cdn.shopify.com
 community.shopify.com
 community.shopify.dev

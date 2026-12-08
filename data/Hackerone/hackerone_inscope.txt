@@ -3193,6 +3193,16 @@ momondo.dk
 momondo.se
 mundi.com.br
 swoodoo.com
+*.hey.com
+basecamp.app
+basecamp.com
+hey.app
+hey.com
+microsoft.com
+app.basecamp.com
+snapcraft.io
+launchpad.37signals.com
+world.hey.com
 *.pci.shopifyinc.com
 *.shopify.com
 *.myshopify.com

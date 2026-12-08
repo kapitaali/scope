@@ -9573,12 +9573,13 @@
       "https://www.mallofoman.net/en",
       "https://www.citycentremalls.com/en-ae/city-centre-meaisem",
       "https://apps.apple.com/app/mall-of-the-emirates-moe/id1449578693",
-      "https://play.google.com/store/search?q=mall+of+emirates&c=apps&hl=en_IN"
+      "https://play.google.com/store/search?q=mall+of+emirates&c=apps&hl=en_IN",
+      "https://play.google.com/store/apps/details?id=com.belongi.moe"
     ],
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-19"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Majid Al Futtaim Properties",
@@ -9587,7 +9588,6 @@
     "platform": "Bugcrowd",
     "reward": "$2500",
     "inscope_domains": [
-      "https://play.google.com/store/apps/details?id=com.belongi.moe",
       "https://api.mafshoppingmalls.com/",
       "https://partnerconnect.maf.ae/",
       "https://ecoupon.maf.ae/",
@@ -9610,7 +9610,7 @@
     "outofscope_domains": [],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-19"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Marketplace Expert SL",
@@ -23889,6 +23889,7 @@
     "platform": "HackerOne",
     "reward": "$$$",
     "inscope_domains": [
+      " https://github.com/vercel-labs/**",
       "*.vercel.com",
       "*.vercel.live",
       "Vercel sandbox",
@@ -23921,7 +23922,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-30"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "KKR-VDP",
@@ -59432,6 +59433,7 @@
       "*.datacredito3.com",
       "*.decisionpoint3.com",
       "*.dicom.cl",
+      "*.digitalriskreduction.com",
       "*.efficientforms.com",
       "*.efficienthire.com",
       "*.employersedge.com",
@@ -59440,7 +59442,6 @@
       "*.equifax.com",
       "*.equifax.com.pe",
       "*.equifax.cr",
-      "*.fraudday.com",
       "*.healthefx.net",
       "*.healthefx.us",
       "*.healthefxforms.us",
@@ -59488,16 +59489,13 @@
       "*equifax.hn",
       "*equifax.pe",
       "*equifax.pt",
-      "*equifax.ru",
       "*equifax.sv",
       "*theworknumber.com",
       "*vaultverify.com",
       "*veraz.com.ar",
       "*www.vaultverify.com",
       "JOBAL.IN",
-      "JOBALIGN.COM",
       "JOBALIGN.INFO",
-      "JOBALIGN.NET",
       "abr.com.au",
       "abrglobal.com",
       "acrcredit.com.au",
@@ -59709,7 +59707,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "ForeScout Technologies",
@@ -64075,6 +64073,40 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Basecamp",
+    "program_url": "https://hackerone.com/basecamp",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "*.hey.com",
+      "Basecamp.app",
+      "HEY.app",
+      "HEY.exe",
+      "app.basecamp.com",
+      "app.fizzy.do",
+      "basecamp-setup.exe",
+      "com.basecamp.bc3",
+      "com.basecamp.bc3-ios",
+      "com.basecamp.hey",
+      "com.hey.app.ios",
+      "hey-mail",
+      "https://github.com/basecamp/once-campfire",
+      "https://github.com/basecamp/trix",
+      "https://github.com/basecamp/writebook",
+      "launchpad.37signals.com",
+      "world.hey.com"
+    ],
+    "outofscope_domains": [
+      "*.basecamphq.com",
+      "*.highrisehq.com",
+      "basecamp.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Shopify",
     "program_url": "https://hackerone.com/shopify",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
@@ -64160,7 +64192,6 @@
       "callbacks.airbnb.com",
       "com.airbnb.android",
       "com.airbnb.app",
-      "com.luxuryretreats.ios",
       "m.airbnb.com",
       "next.airbnb.com",
       "one.airbnb.com",
@@ -64171,6 +64202,7 @@
     ],
     "outofscope_domains": [
       "admin.demo.urbandoor.com",
+      "com.luxuryretreats.ios",
       "demo.urbandoor.com",
       "luckey.app",
       "luckey.fr",
@@ -64181,7 +64213,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Booking.com",
@@ -64830,7 +64862,7 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "X / xAI",
+    "name": "SpaceXSI",
     "program_url": "https://hackerone.com/spacexsi",
     "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
     "platform": "HackerOne",
@@ -64874,7 +64906,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Cloudflare Public Bug Bounty",
@@ -65211,6 +65243,53 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "X / xAI",
+    "program_url": "https://hackerone.com/spacexsi",
+    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
+    "platform": "HackerOne",
+    "reward": "$$$",
+    "inscope_domains": [
+      "*.grok.com",
+      "*.twimg.com",
+      "*.twitter.com",
+      "*.vine.co",
+      "*.x.ai",
+      "*.x.com",
+      "Grok Bot Desktop",
+      "Grok Build Desktop",
+      "X Pixel Helper (Chrome Extension)",
+      "accounts.x.ai",
+      "ai.x.GrokApp",
+      "ai.x.grok",
+      "ai.x.grok.bot",
+      "chat.x.com",
+      "co.anysphere.cursor",
+      "co.anysphere.sand",
+      "com.atebits.Tweetie2",
+      "com.twitter.android",
+      "console.x.ai",
+      "console.x.com",
+      "cursor.com",
+      "cursor.sh",
+      "grok-build-cli",
+      "grok.com",
+      "grokipedia.com",
+      "money.x.com",
+      "pscp.tv",
+      "spacexsi.com",
+      "t.co",
+      "x.ai",
+      "x.com",
+      "xadsacademy.com"
+    ],
+    "outofscope_domains": [
+      "authenticator.cursor.sh"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-04"
+  },
+  {
     "name": "Posti Bug Bounty ",
     "program_url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -65334,40 +65413,6 @@
       "tweethunter.io",
       "www.lemcal.com",
       "www.lemlist.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Basecamp",
-    "program_url": "https://hackerone.com/basecamp",
-    "logo": "https://www.hackerone.com/themes/custom/hackerone/assets/favicons/favicon.ico",
-    "platform": "HackerOne",
-    "reward": "$$$",
-    "inscope_domains": [
-      "*.hey.com",
-      "Basecamp.app",
-      "HEY.app",
-      "HEY.exe",
-      "app.basecamp.com",
-      "app.fizzy.do",
-      "basecamp-setup.exe",
-      "com.basecamp.bc3",
-      "com.basecamp.bc3-ios",
-      "com.basecamp.hey",
-      "com.hey.app.ios",
-      "hey-mail",
-      "https://github.com/basecamp/once-campfire",
-      "https://github.com/basecamp/trix",
-      "https://github.com/basecamp/writebook",
-      "launchpad.37signals.com",
-      "world.hey.com"
-    ],
-    "outofscope_domains": [
-      "*.basecamphq.com",
-      "*.highrisehq.com",
-      "basecamp.com"
     ],
     "issues_reported": [],
     "scamhit": "",

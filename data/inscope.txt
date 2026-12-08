@@ -898,6 +898,7 @@ paypal-*.com
 *.ovofinansial.com
 *.taralite.com
 *.kayak.com
+*.hey.com
 *.pci.shopifyinc.com
 *.shopify.com
 *.myshopify.com
@@ -4887,6 +4888,14 @@ momondo.dk
 momondo.se
 mundi.com.br
 swoodoo.com
+basecamp.app
+basecamp.com
+hey.app
+hey.com
+app.basecamp.com
+snapcraft.io
+launchpad.37signals.com
+world.hey.com
 shopify.com
 vendorvoice.shopifycloud.com
 nsolid-test-console.shopifycloud.com
