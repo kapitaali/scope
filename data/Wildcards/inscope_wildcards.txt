@@ -40,6 +40,9 @@
 *.chmfin.com
 *.chimebank.com
 *.saltlabs.com
+*.meraki.com
+*.ikarem.io
+*.network-auth.com
 *.wien.gv.at
 *.magwien.gv.at
 *.gesundheitsverbund.at
@@ -1067,10 +1070,6 @@ sks-*.exo.io
 *.marionnaud.cz
 *.marionnaud.ro
 *.marionnaud.sk
-*.mas.mobilevikings.be
-*.mobilevikings.be
-*.prd-pub.mobilevikings.be
-*.prd.mobilevikings.be
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
@@ -1141,9 +1140,7 @@ sks-*.exo.io
 *.stag.weareone.world
 *.tomorrowland.com
 *.trouw.nl
-*.truelayer.cloud
 *.truelayer.com
-*.truelayer.io
 *.zimpler.net
 *.sandbox.zimpler.net
 *.staging.zimpler.net
