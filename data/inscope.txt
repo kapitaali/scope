@@ -1000,7 +1000,6 @@ devdegree*.shopifycloud.com
 *.dpgmedia.be
 *.dpgmedia.nl
 *.dashlane.com
-*.datacamp.com
 *.demorgen.be
 *.volkskrant.nl
 *.digitalocean.com
@@ -1120,8 +1119,6 @@ sks-*.exo.io
 *.vintia.com
 *.wecosystem.com
 *.app.spacelift.dev
-*.sqills.com
-*.sqills.team
 *.superdrug.com
 *.savers.co.uk
 *.tempo-team.*
@@ -1159,12 +1156,6 @@ sks-*.exo.io
 *.uphold.com
 *.vtm.be
 *.vtmgo.be
-*.deliciousbrains.com
-*.localwp.com
-*.nitropack.io
-*.studiopress.com
-*.wpengine.io
-*.wpesvc.net
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw
@@ -2407,7 +2398,6 @@ anduril.com
 accounts.twilio.com
 api.authy.com
 api.segment.io
-segment.com
 api.segmentapis.com
 api.sendgrid.com
 api.stytch.com
@@ -3196,6 +3186,7 @@ visa.co.nz
 currencycloud.com
 myvisacardportal.com
 visa.com.az
+visa.com.au
 visa.com.ua
 indiairf.visaonline.com
 lac-visa-payments-day.visa.com
@@ -3215,7 +3206,6 @@ vasdemos.visa.com
 vgov.catalogue.digitalcontrolroom.com
 virpcm.visaonline.com
 visa.co.za
-visa.com.au
 visa.com.jm
 visa.com.mx
 visa.com.ru
@@ -3570,6 +3560,9 @@ anfcorp.com
 corporate.abercrombie.com
 hollisterco.com
 odk.otherside.xyz
+assets.mudwater.bayc.com
+mudwater.bayc.com
+mudwater.game
 app.moderntreasury.com
 cdn.moderntreasury.com
 notion.so
@@ -5196,15 +5189,6 @@ platform.cloudways.com
 unified.cloudways.com
 cloudways.com
 css-tricks.com
-profiles-api.datacamp.com
-app.datacamp.com
-assessment-api.datacamp.com
-assessment-v2.datacamp.com
-assessment.datacamp.com
-campus.datacamp.com
-practice.datacamp.com
-projects.datacamp.com
-datacamp.com
 myaccount.demorgen.be
 demorgen.be
 myaccount.volkskrant.nl
@@ -5569,6 +5553,7 @@ ad-smartour.qplanning.qone.mateco.eu
 mobilevikings.be
 api.unleashed.be
 uwa.mobilevikings.be
+auth.mobilevikings.be
 jimmobile.be
 vpn.mobilevikings.be
 mgm.mobilevikings.be
@@ -5775,16 +5760,6 @@ vrt.be
 myaccount.vtm.be
 vtm.be
 vtmgo.be
-app.getflywheel.com
-getflywheel.com
-my.wpengine.com
-payments.wpengine.com
-wpengine.com
-advancedcustomfields.com
-bettersearchreplace.com
-makeshift.film
-studiopress.blog
-torquemag.io
 watsons.com.hk
 0.watsons.com.hk
 api.watsons.com.hk
@@ -5861,8 +5836,6 @@ campaign.drogas.lt
 campaign.drogas.lv
 moneyback.com.hk
 mapi.moneyback.com.hk
-hub.vznkul.be
-hubacc.vznkul.be
 intigriti.com
 vpn.intigriti.rocks
 metabase.pwn.intigriti.rocks
