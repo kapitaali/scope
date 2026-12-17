@@ -1,12 +1,2 @@
-*.sqills.com
-*.sqills.team
-*.truelayer.cloud
-*.truelayer.io
-*.topperpay.com
-*.uphold.com
-*.deliciousbrains.com
-*.localwp.com
-*.nitropack.io
-*.studiopress.com
-*.wpengine.io
-*.wpesvc.net
+*.ninjakiwi.me
+*.nkstatic.com
