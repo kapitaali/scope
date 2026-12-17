@@ -169,11 +169,10 @@ demovehicles.rivian.com
 feedback.rivian.com
 internalshop.rivian.com
 media.rivian.com
+offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
 *.event.sbb.ch
-api.danalock.com
-dev.api.danalock.com
 simscale.com
 *.red.sqills.team
 booking.*.cloud.sqills.com

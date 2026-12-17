@@ -529,9 +529,6 @@ be.nexuzhealth.mobile.kws
 be.nexuzhealth.mobile.mynexuz
 mynexuz.be
 liquidfiles.nexuzhealth.com
-idp-url.nexuzhealth.be
-idp-contact.nexuzhealth.be
-media.nexuzhealth.be
 analytics.ninjakiwi.com
 api.ninjakiwi.com
 guts.ninjakiwi.com
@@ -683,10 +680,6 @@ sbbcargo.com
 *sbbcargo.com
 transsicura.ch
 *transsicura.ch
-staging.api.danalock.com
-danalock.com
-staging.airbnb.danalock.com
-api.danalock.com
 *.cognitec-systems.de
 *.cognitec.com
 *.danalock.com
