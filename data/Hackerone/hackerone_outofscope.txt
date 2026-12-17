@@ -1582,8 +1582,6 @@ thinkmoney-idcheck.capitalone.co.uk
 travel-qa.capitalone.com
 travel.capitalone.com
 very-idcheck.capitalone.co.uk
-memorable.io
-reddit.secure.force.com
 *.clearxchange.com
 *bc.earlywarning.com
 api.zmsp.*.earlywarning.io
@@ -1846,7 +1844,10 @@ track.email.elastic.co
 *.communicatie.vennhypotheken.nl
 *.events.gs.com
 gs.com
+*.gspublishing.com
+*.gspublishing.gs.com
 *.overrules.vennhypotheken.nl
+*.publishing.gs.com
 *.rocaton.com
 secure.rocaton.com
 *.scripts.vennhypotheken.nl
