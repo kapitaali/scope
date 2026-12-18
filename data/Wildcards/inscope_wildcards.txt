@@ -479,7 +479,7 @@ test*.redoxengine.com
 *.hypr.com
 *.bridge.xyz
 *.lemonsqueezy.com
-*.link.co
+*.link.com
 *.metronome.com
 *.recko.io
 *.reckoproduction.com
@@ -1039,16 +1039,6 @@ sks-*.exo.io
 *.werkenbijgamma.be
 *.werkenbijkarwei.nl
 *.latchapp.com
-*.klubcinema.fr
-*.megatix.be
-*.kinepolis.be
-*.kinepolis.ch
-*.kinepolis.com
-*.kinepolis.fr
-*.kinepolis.lu
-*.kinepolis.nl
-*.landmarkcinemas.com
-*.mjrtheatres.com
 *.kruidvatkids.nl
 *.kruidvat.nl
 *.kruidvat.be
