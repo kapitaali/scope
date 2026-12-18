@@ -425,6 +425,7 @@ rws*.reflexisinc.com
 *.bussalesret.att.com
 *.ccltraining.att.com
 *.cctrng.att.com
+*.centurylink.com
 *.comtrain.directv.com
 *.consumercares.att.com
 *.coretechtraining.att.com
@@ -440,6 +441,7 @@ rws*.reflexisinc.com
 *.leadershiphub.att.com
 *.learning.directv.com
 *.learningconnection.att.com
+*.lumen.com
 *.mdp.att.com
 *.mobilityranfo.att.com
 *.oml.att.com

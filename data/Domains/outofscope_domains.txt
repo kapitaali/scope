@@ -1938,9 +1938,11 @@ attdashboard.wireless.att.com
 attpurchasing.com
 attsuppliers.com
 authkeysmx01.att.com.mx
+centurylink.com
 accesspro.att.com
 dna-uat.az.cloud.att.com
 clec.att.com
+lumen.com
 prod-taxexempt.att.com
 rcloud.social
 thedirectvmarketingzone.com
