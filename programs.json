@@ -4281,28 +4281,6 @@
     "last_updated": "2026-11-10"
   },
   {
-    "name": "Salto Home Solutions",
-    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "staging.api.danalock.com",
-      "Danalock Android",
-      "Danalock IOS",
-      "https://danalock.com/",
-      "https://staging.airbnb.danalock.com/login",
-      "https://api.danalock.com/swagger/index.html"
-    ],
-    "outofscope_domains": [
-      "https://api.danalock.com",
-      "https://dev.api.danalock.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-11"
-  },
-  {
     "name": "Salto Vulnerability Disclosure ",
     "program_url": "https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -5634,51 +5612,6 @@
       "*app.simple-reports.com/demo"
     ],
     "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Aiven Managed Bug Bounty",
-    "program_url": "https://bugcrowd.com/engagements/aiven-mbb-og",
-    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
-    "platform": "Bugcrowd",
-    "reward": "$25000",
-    "inscope_domains": [
-      "https://aiven.io/clickhouse",
-      "https://aiven.io/docs/products/metrics/concepts/metrics-overview",
-      "Aiven for Valkey",
-      "Aiven for Apache Kafka",
-      "Aiven for OpenSearch",
-      "Aiven for Grafana",
-      "Aiven for PostgreSQL",
-      "Aiven for MySQL",
-      "https://regatta.aiven.io/",
-      "https://aiven.io/",
-      "https://console.aiven.io/login",
-      "https://api.aiven.io/login",
-      "https://github.com/Aiven-Open",
-      "https://github.com/Aiven",
-      "http://falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com/",
-      "Third-party dependency versions"
-    ],
-    "outofscope_domains": [
-      "aquarium.aiven.io\t",
-      "uptime.aiven.io\t",
-      "video.aiven.io\t",
-      "aiven.io/community",
-      "aiven.io/contact",
-      "Customer services you did not create",
-      "*.aiven.fi",
-      "github.com/Aiven-Labs",
-      "*.avns.net",
-      "events.aiven.io",
-      "ideas.aiven.io",
-      "aivenhelp.zendesk.com",
-      "support.aiven.io",
-      "Creation of support tickets",
-      "https://aiven.io/runtime"
-    ],
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
@@ -8323,6 +8256,29 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-15"
+  },
+  {
+    "name": "Hypixel Studios Managed Bug Bounty Engagement",
+    "program_url": "https://bugcrowd.com/engagements/hypixel-studios-mbb-og",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$25000",
+    "inscope_domains": [
+      "Hypixel Public APIs",
+      "Hytale Game Client",
+      "Hytale Game Server",
+      "Hytale Launcher",
+      "https://accounts.hytale.com/login",
+      "https://store.hytale.com/",
+      "https://hytale.com/",
+      "3rd Party Integrations (Hytale-side issues only)",
+      "https://hytale.dev/",
+      "http://hytale.dev"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-08"
   },
   {
     "name": "Hypixel Studios Managed Bug Bounty Engagement",
@@ -65394,6 +65350,73 @@
       "support.hackerone.com",
       "www.h1.community",
       "www.hackeronestatus.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Salto Home Solutions",
+    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "staging.api.danalock.com",
+      "Danalock Android",
+      "Danalock IOS",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "https://api.danalock.com/swagger/index.html"
+    ],
+    "outofscope_domains": [
+      "https://api.danalock.com",
+      "https://dev.api.danalock.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-11"
+  },
+  {
+    "name": "Aiven Managed Bug Bounty",
+    "program_url": "https://bugcrowd.com/engagements/aiven-mbb-og",
+    "logo": "https://www.bugcrowd.com/wp-content/themes/bugcrowd/assets/images/favicon/favicon-32x32.png",
+    "platform": "Bugcrowd",
+    "reward": "$25000",
+    "inscope_domains": [
+      "https://aiven.io/clickhouse",
+      "https://aiven.io/docs/products/metrics/concepts/metrics-overview",
+      "Aiven for Valkey",
+      "Aiven for Apache Kafka",
+      "Aiven for OpenSearch",
+      "Aiven for Grafana",
+      "Aiven for PostgreSQL",
+      "Aiven for MySQL",
+      "https://regatta.aiven.io/",
+      "https://aiven.io/",
+      "https://console.aiven.io/login",
+      "https://api.aiven.io/login",
+      "https://github.com/Aiven-Open",
+      "https://github.com/Aiven",
+      "http://falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com/",
+      "Third-party dependency versions"
+    ],
+    "outofscope_domains": [
+      "aquarium.aiven.io\t",
+      "uptime.aiven.io\t",
+      "video.aiven.io\t",
+      "aiven.io/community",
+      "aiven.io/contact",
+      "Customer services you did not create",
+      "*.aiven.fi",
+      "github.com/Aiven-Labs",
+      "*.avns.net",
+      "events.aiven.io",
+      "ideas.aiven.io",
+      "aivenhelp.zendesk.com",
+      "support.aiven.io",
+      "Creation of support tickets",
+      "https://aiven.io/runtime"
     ],
     "issues_reported": [],
     "scamhit": "",

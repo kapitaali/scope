@@ -1,5 +1,3 @@
-*.aiven.fi
-*.avns.net
 *streaming*.arlo.com
 cvrstreaming*.arlo.com
 jira*.integrations.asana.plus
