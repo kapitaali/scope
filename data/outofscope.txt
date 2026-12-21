@@ -511,6 +511,8 @@ dev*.urbanclap.com
 *.phunware.com
 *.ritzcarlton.com
 *.ritzcarltonyachtcollection.com
+*.flipkart.net
+*.payzippy.com
 *.atlassian.net
 *.paypal.cn
 *.pixiv.co.jp
@@ -646,6 +648,11 @@ e.g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.allegro.cz
+*.allegro.pl
+*.allegro.sk
+*.allegrogroup.com
+*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
@@ -689,9 +696,6 @@ e.g.*.slackhq.com
 *.ripe.net
 *.newyorkredbulls.com
 *.event.sbb.ch
-*.red.sqills.team
-booking.*.cloud.sqills.com
-booking.*.sqills.com
 *.ccnag.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com
@@ -2799,6 +2803,10 @@ towneplacesuites.marriott.com
 vacations.marriott.com
 msg-gateway.marriott.com
 travelagents.marriott.com
+accounts.myntra.com
+brandhub.flipkart.com
+retailerhub.flipkart.com
+vendorhub.flipkart.com
 learn.acronis.com
 training.acronis.com
 blog.chain.link
@@ -3594,6 +3602,11 @@ pro.nexuzhealth.hn
 nexuzhealth.atlassian.net
 media.nexuzhealth.be
 idp-contact.nexuzhealth.be
+rancher.ninjakiwi.com
+rancher.ninjakiwi.me
+store.ninjakiwi.com
+support.ninjakiwi.com
+icarusadmin.ninjakiwi.com
 personio.de
 personio.slack.com
 statuspage.personio.de
@@ -3625,9 +3638,8 @@ media.rivian.com
 offlease.rivian.com
 stories.rivian.com
 view.e.rivian.com
-simscale.com
-careers.sqills.com
-welcome.sqills.com
+api.danalock.com
+dev.api.danalock.com
 f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no
 kvadrat.no
 viavika.no

@@ -511,6 +511,8 @@ dev*.urbanclap.com
 *.phunware.com
 *.ritzcarlton.com
 *.ritzcarltonyachtcollection.com
+*.flipkart.net
+*.payzippy.com
 *.atlassian.net
 *.paypal.cn
 *.pixiv.co.jp
@@ -646,6 +648,11 @@ e.g.*.slackhq.com
 *.rubyonrails.org
 *.agilebits.com
 *.aikido.dev
+*.allegro.cz
+*.allegro.pl
+*.allegro.sk
+*.allegrogroup.com
+*.axelspringer.com
 *.info.buhlergroup.com
 *.learnhub.buhlergroup.com
 *.virtualworld-portal.buhlergroup.com
@@ -689,9 +696,6 @@ e.g.*.slackhq.com
 *.ripe.net
 *.newyorkredbulls.com
 *.event.sbb.ch
-*.red.sqills.team
-booking.*.cloud.sqills.com
-booking.*.sqills.com
 *.ccnag.com
 *.connect.coca-cola.com
 *.crewconnect.coca-cola.com

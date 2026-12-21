@@ -1391,7 +1391,8 @@
       "evisa.gov.mz",
       "https://uketa.vfsglobal.com/forms/UKETA/",
       "https://www.vfsglobalcustomerexperience.com/CustomerFeedback/GeneralFeedback/Index",
-      "https://www.visaforkorea-sl.com/"
+      "https://www.visaforkorea-sl.com/",
+      "expocitydubaivfs.com"
     ],
     "outofscope_domains": [
       "All other VFS assets that are not listed above as in scope are automatically out of scope",
@@ -1415,7 +1416,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-11-18"
+    "last_updated": "2026-12-21"
   },
   {
     "name": "VINCI SA - Public program",
@@ -1640,6 +1641,28 @@
     "last_updated": "2026-11-26"
   },
   {
+    "name": "Allegro",
+    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4000",
+    "inscope_domains": [
+      "*.allegro.cz.allegrosandbox.pl",
+      "*.allegro.pl.allegrosandbox.pl",
+      "*.allegro.sk.allegrosandbox.pl"
+    ],
+    "outofscope_domains": [
+      "*.allegro.cz",
+      "*.allegro.pl",
+      "*.allegro.sk",
+      "*.allegrogroup.com",
+      "Any production website owned by Allegro not listed in Domains"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "Arbonia VDP program",
     "program_url": "https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -1785,6 +1808,62 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
+  },
+  {
+    "name": "Axel Springer National Media & Tech",
+    "program_url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2500",
+    "inscope_domains": [
+      "newsos.com",
+      "politico.eu",
+      "adtechnology.axelspringer.com",
+      "*.asadcdn.com",
+      "bild.de",
+      "welt.de",
+      "epaper.welt.de",
+      "cancellation.prod.ps.welt.de",
+      "digital.welt.de",
+      "signin.auth.welt.de",
+      "m.bild.de",
+      "*.hey.bild.de",
+      "go.welt.de",
+      "*.auth.bild.de",
+      "*.sportbild.de",
+      "meinkonto.bild.de",
+      "*.bild.tv",
+      "*.computerbild.de",
+      "18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39",
+      "dealer.prod.ps.axelspringer.de/purchases/*",
+      "*.germany.politico.eu",
+      "*.welt.de",
+      "*.bild.de",
+      "*.bild.design",
+      "*.autobild.de",
+      "*.bz-berlin.de",
+      "*.spring-media.de",
+      "*.springtools.de",
+      "editorial.one",
+      "*.as-nmt.de",
+      "*.ein-herz-fuer-kinder.de",
+      "*.fitbook.de",
+      "*.myhomebook.de",
+      "*.petbook-magazine.com/",
+      "*.petbook.de",
+      "*.stylebook.de",
+      "*.techbook.de",
+      "*.travelbook.de",
+      "*.wissen-sie-mehr.de",
+      "technik.autobild.de",
+      "technik.beta.autobild.de"
+    ],
+    "outofscope_domains": [
+      "*.axelspringer.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-09"
   },
   {
     "name": "Axel Springer SE Vulnerability Disclosure Program",
@@ -2788,6 +2867,44 @@
     "last_updated": "2026-10-08"
   },
   {
+    "name": "Here Technologies",
+    "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "HERE WeGo iOS",
+      "HERE WeGo Android",
+      "registry.service.api.platform.here.com",
+      "*.data.api.platform.here.com",
+      "*.metrics.platform.here.com",
+      "*.platform.here.com",
+      "search.hereapi.com",
+      "transit.hereapi.com",
+      "vector.hereapi.com",
+      "mobilitygraph.hereapi.com",
+      "*.router.hereapi.com",
+      "*.subp-router.hereapi.com",
+      "*.hereapi.com",
+      "account.api.here.com",
+      "account.here.com",
+      "listing.here.com",
+      "mapcreator.here.com",
+      "*.scbe.api.here.com",
+      "*.here.com",
+      "xyz.api.here.com",
+      "api.naksha.here.com",
+      "interactive.data.api.platform.here.com",
+      "Leaked/Compromised Employee Credentials",
+      "Leaked Service Credentials",
+      "All other related services owned by HERE"
+    ],
+    "outofscope_domains": [],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-11-23"
+  },
+  {
     "name": "Het Laatste Nieuws",
     "program_url": "https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -3664,6 +3781,40 @@
     "last_updated": "2026-10-23"
   },
   {
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€4125",
+    "inscope_domains": [
+      "analytics.ninjakiwi.com",
+      "api.ninjakiwi.com",
+      "guts.ninjakiwi.com",
+      "*.ninjakiwi.me",
+      "*.nkstatic.com",
+      "battles.tv",
+      "data.ninjakiwi.com",
+      "ninja.kiwi",
+      "ninjakiwi.com",
+      "alerts.ninjakiwi.com",
+      "boomer2.ninjakiwi.com",
+      "ct.ninjakiwi.com",
+      "mynk-dash.ninjakiwi.com",
+      "mynk.ninjakiwi.com",
+      "*.souparea.com"
+    ],
+    "outofscope_domains": [
+      "rancher.ninjakiwi.com",
+      "rancher.ninjakiwi.me",
+      "store.ninjakiwi.com",
+      "support.ninjakiwi.com",
+      "icarusadmin.ninjakiwi.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-10-08"
+  },
+  {
     "name": "NxtPort VDP",
     "program_url": "https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4243,6 +4394,28 @@
     "last_updated": "2026-11-10"
   },
   {
+    "name": "Salto Home Solutions",
+    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+    "logo": "https://login.intigriti.com/apple-touch-icon.png",
+    "platform": "Intigriti",
+    "reward": "€2000",
+    "inscope_domains": [
+      "staging.api.danalock.com",
+      "Danalock Android",
+      "Danalock IOS",
+      "https://danalock.com/",
+      "https://staging.airbnb.danalock.com/login",
+      "https://api.danalock.com/swagger/index.html"
+    ],
+    "outofscope_domains": [
+      "https://api.danalock.com",
+      "https://dev.api.danalock.com"
+    ],
+    "issues_reported": [],
+    "scamhit": "",
+    "last_updated": "2026-12-11"
+  },
+  {
     "name": "Salto Vulnerability Disclosure ",
     "program_url": "https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
@@ -4301,27 +4474,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-11-03"
-  },
-  {
-    "name": "SimScale",
-    "program_url": "https://www.intigriti.com/programs/simscale/simscale/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€6000",
-    "inscope_domains": [
-      "SimScale API",
-      "SimScale Platform",
-      "SimScale MCP and OAuth",
-      "SimScale Forum",
-      "SimScale Website"
-    ],
-    "outofscope_domains": [
-      "https://www.simscale.com/api/v1/projects/*",
-      "www.simscale.com/forum/users/*.json"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-12-20"
   },
   {
     "name": "Social Deal",
@@ -4395,27 +4547,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Sqills",
-    "program_url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2500",
-    "inscope_domains": [
-      "*.sqills.com",
-      "*.sqills.team"
-    ],
-    "outofscope_domains": [
-      "*.red.sqills.team",
-      "booking.*.cloud.sqills.com",
-      "booking.*.sqills.com",
-      "careers.sqills.com",
-      "welcome.sqills.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-10"
   },
   {
     "name": "Storebrand Responsible Disclosure",
@@ -22814,6 +22945,8 @@
       "dev.alshaya.com",
       "devimages.alshaya.com",
       "eg.hm.com",
+      "eyewa.com",
+      "eyewacdn.com",
       "gtmsservice.alshaya.com",
       "id6472633752",
       "internaljobs.alshaya.com",
@@ -22850,6 +22983,7 @@
       "starbucks-t%C3%BCrkiye/id1100698915?l=tr",
       "starbucks.az",
       "suppliertraining.alshaya.com",
+      "theopticalclub.com",
       "tracking.victoriassecret.cz",
       "victoriassecret.cz",
       "victoriassecret.ro/",
@@ -22885,7 +23019,7 @@
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-21"
   },
   {
     "name": "Ring",
@@ -61380,10 +61514,17 @@
       "https://www.flipkart.com",
       "https://www.myntra.com"
     ],
-    "outofscope_domains": [],
+    "outofscope_domains": [
+      "*.flipkart.net",
+      "accounts.myntra.com",
+      "brandhub.flipkart.com",
+      "https://*.payzippy.com",
+      "retailerhub.flipkart.com",
+      "vendorhub.flipkart.com"
+    ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-08"
+    "last_updated": "2026-12-21"
   },
   {
     "name": "Acronis",
@@ -65357,120 +65498,46 @@
     "last_updated": "2026-10-08"
   },
   {
-    "name": "Here Technologies",
-    "program_url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+    "name": "SimScale",
+    "program_url": "https://www.intigriti.com/programs/simscale/simscale/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
-    "reward": "€2000",
+    "reward": "€6000",
     "inscope_domains": [
-      "HERE WeGo iOS",
-      "HERE WeGo Android",
-      "registry.service.api.platform.here.com",
-      "*.data.api.platform.here.com",
-      "*.metrics.platform.here.com",
-      "*.platform.here.com",
-      "search.hereapi.com",
-      "transit.hereapi.com",
-      "vector.hereapi.com",
-      "mobilitygraph.hereapi.com",
-      "*.router.hereapi.com",
-      "*.subp-router.hereapi.com",
-      "*.hereapi.com",
-      "account.api.here.com",
-      "account.here.com",
-      "listing.here.com",
-      "mapcreator.here.com",
-      "*.scbe.api.here.com",
-      "*.here.com",
-      "xyz.api.here.com",
-      "api.naksha.here.com",
-      "interactive.data.api.platform.here.com",
-      "Leaked/Compromised Employee Credentials",
-      "Leaked Service Credentials",
-      "All other related services owned by HERE"
-    ],
-    "outofscope_domains": [],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-11-23"
-  },
-  {
-    "name": "Salto Home Solutions",
-    "program_url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€2000",
-    "inscope_domains": [
-      "staging.api.danalock.com",
-      "Danalock Android",
-      "Danalock IOS",
-      "https://danalock.com/",
-      "https://staging.airbnb.danalock.com/login",
-      "https://api.danalock.com/swagger/index.html"
+      "SimScale API",
+      "SimScale Platform",
+      "SimScale MCP and OAuth",
+      "SimScale Forum",
+      "SimScale Website"
     ],
     "outofscope_domains": [
-      "https://api.danalock.com",
-      "https://dev.api.danalock.com"
+      "https://www.simscale.com/api/v1/projects/*",
+      "www.simscale.com/forum/users/*.json"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-20"
   },
   {
-    "name": "Axel Springer National Media & Tech",
-    "program_url": "https://www.intigriti.com/programs/axelspringerse/nmt/detail",
+    "name": "Sqills",
+    "program_url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
     "logo": "https://login.intigriti.com/apple-touch-icon.png",
     "platform": "Intigriti",
     "reward": "€2500",
     "inscope_domains": [
-      "newsos.com",
-      "politico.eu",
-      "adtechnology.axelspringer.com",
-      "*.asadcdn.com",
-      "bild.de",
-      "welt.de",
-      "epaper.welt.de",
-      "cancellation.prod.ps.welt.de",
-      "digital.welt.de",
-      "signin.auth.welt.de",
-      "m.bild.de",
-      "*.hey.bild.de",
-      "go.welt.de",
-      "*.auth.bild.de",
-      "*.sportbild.de",
-      "meinkonto.bild.de",
-      "*.bild.tv",
-      "*.computerbild.de",
-      "18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39",
-      "dealer.prod.ps.axelspringer.de/purchases/*",
-      "*.germany.politico.eu",
-      "*.welt.de",
-      "*.bild.de",
-      "*.bild.design",
-      "*.autobild.de",
-      "*.bz-berlin.de",
-      "*.spring-media.de",
-      "*.springtools.de",
-      "editorial.one",
-      "*.as-nmt.de",
-      "*.ein-herz-fuer-kinder.de",
-      "*.fitbook.de",
-      "*.myhomebook.de",
-      "*.petbook-magazine.com/",
-      "*.petbook.de",
-      "*.stylebook.de",
-      "*.techbook.de",
-      "*.travelbook.de",
-      "*.wissen-sie-mehr.de",
-      "technik.autobild.de",
-      "technik.beta.autobild.de"
+      "*.sqills.com",
+      "*.sqills.team"
     ],
     "outofscope_domains": [
-      "*.axelspringer.com"
+      "*.red.sqills.team",
+      "booking.*.cloud.sqills.com",
+      "booking.*.sqills.com",
+      "careers.sqills.com",
+      "welcome.sqills.com"
     ],
     "issues_reported": [],
     "scamhit": "",
-    "last_updated": "2026-10-09"
+    "last_updated": "2026-10-10"
   },
   {
     "name": "Hostinger Sprint Program (POV)",
@@ -65784,62 +65851,6 @@
     "issues_reported": [],
     "scamhit": "",
     "last_updated": "2026-10-15"
-  },
-  {
-    "name": "Allegro",
-    "program_url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4000",
-    "inscope_domains": [
-      "*.allegro.cz.allegrosandbox.pl",
-      "*.allegro.pl.allegrosandbox.pl",
-      "*.allegro.sk.allegrosandbox.pl"
-    ],
-    "outofscope_domains": [
-      "*.allegro.cz",
-      "*.allegro.pl",
-      "*.allegro.sk",
-      "*.allegrogroup.com",
-      "Any production website owned by Allegro not listed in Domains"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
-  },
-  {
-    "name": "Ninja Kiwi Games Bug Bounty program",
-    "program_url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
-    "logo": "https://login.intigriti.com/apple-touch-icon.png",
-    "platform": "Intigriti",
-    "reward": "€4125",
-    "inscope_domains": [
-      "analytics.ninjakiwi.com",
-      "api.ninjakiwi.com",
-      "guts.ninjakiwi.com",
-      "*.ninjakiwi.me",
-      "*.nkstatic.com",
-      "battles.tv",
-      "data.ninjakiwi.com",
-      "ninja.kiwi",
-      "ninjakiwi.com",
-      "alerts.ninjakiwi.com",
-      "boomer2.ninjakiwi.com",
-      "ct.ninjakiwi.com",
-      "mynk-dash.ninjakiwi.com",
-      "mynk.ninjakiwi.com",
-      "*.souparea.com"
-    ],
-    "outofscope_domains": [
-      "rancher.ninjakiwi.com",
-      "rancher.ninjakiwi.me",
-      "store.ninjakiwi.com",
-      "support.ninjakiwi.com",
-      "icarusadmin.ninjakiwi.com"
-    ],
-    "issues_reported": [],
-    "scamhit": "",
-    "last_updated": "2026-10-08"
   },
   {
     "name": "Reddit",
