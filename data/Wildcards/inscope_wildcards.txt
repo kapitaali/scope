@@ -51,6 +51,11 @@
 *.classdojo.co.uk
 *.doj.io
 *.dojo.me
+*.eua.cms.gov
+*nsa-idr.cms.gov
+*.cms.gov
+*.medicaid.gov
+*.bluebutton.cms.gov
 *.sys.comcast.net
 *.dell.com
 *.delltechnologies.com
@@ -315,10 +320,6 @@ app*.hubspot.com
 *.verilyme.com
 *.varonis.com
 *.varonis.io
-*.klarna.com
-*.klarna.net
-*.klarnacdn.net
-*.pricerunner.com
 *.nflxext.com
 *.nflximg.net
 *.nflxso.net
@@ -909,9 +910,6 @@ devdegree*.shopifycloud.com
 *.uisp.com
 *.sc-core.net
 *.sc-corp.net
-*.uberinternal.com
-*ubereats.com
-*.ubereats.com
 *.yelp.com
 *.yelpwifi.com
 *.cloud.vimeo.com
@@ -1054,8 +1052,6 @@ sks-*.exo.io
 *.mobilevikings.be
 *.prd-pub.mobilevikings.be
 *.prd.mobilevikings.be
-*.ninjakiwi.me
-*.nkstatic.com
 *.minggo.io
 *.brightstaffing.be
 *.infino.be

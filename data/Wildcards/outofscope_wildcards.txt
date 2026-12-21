@@ -16,6 +16,9 @@ jira*.integrations.asana.plus
 *.test.taxify.eu
 bugcrowd*.freshdesk.com
 *.bullish.com
+*.data.cms.gov
+*.healthcare.gov
+*.cuidadodesalud.gov
 *buddybot.lab.epam.com
 *.buddybot.lab.epam.com
 *.db.fivetran.com
@@ -609,12 +612,6 @@ dev*.playcanvas.com
 *.roomvaluesteam.com
 *.testaroom.cloud
 *.testaroom.com
-*.ubercarshare.com
-*.uberscoot.us
-*.ubertransit.io
-*scaledsolutions.uber.com
-scaledsolutions*.uber.com
-*.uber.com.cn
 *.yelp-support.com
 *.boost.livestream.com
 *.cdn.magisto.com
