@@ -3372,9 +3372,6 @@ jobs.exoscale.com
 hotelservice.hrs.com
 jobs.hrs.com
 hrs.com
-actie.parool.nl
-parool.nl
-abonnement.parool.nl
 houseofhr.com
 rebel.houseofhr.com
 autodiscover.innogames.de
